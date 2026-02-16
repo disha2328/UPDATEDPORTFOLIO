@@ -1,0 +1,130 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>My Portfolio</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            background-color: #f2f2f2;
+            margin: 0;
+            padding: 0;
+            text-align: center;
+        }
+
+        header {
+            background-color: #6c63ff;
+            color: white;
+            padding: 20px;
+        }
+
+        .intro {
+            margin: 20px;
+        }
+
+        img {
+            width: 150px;
+            border-radius: 10px;
+        }
+
+        .grid {
+            display: grid;
+            grid-template-columns: repeat(3, 1fr);
+            gap: 20px;
+            padding: 20px;
+        }
+
+        .card {
+            background-color: white;
+            padding: 15px;
+            border-radius: 10px;
+            box-shadow: 0 0 10px rgba(0,0,0,0.1);
+        }
+
+        button {
+            padding: 8px 15px;
+            margin: 5px;
+            border: none;
+            border-radius: 5px;
+            cursor: pointer;
+        }
+
+        footer {
+            background-color: #6c63ff;
+            color: white;
+            padding: 10px;
+        }
+
+        #domSection {
+            margin: 30px;
+            padding: 20px;
+            background-color: #ffffff;
+            border-radius: 10px;
+        }
+    </style>
+</head>
+<body>
+
+<header>
+    <h1>Disha Lalwani</h1>
+    <p>B.Tech Information Technology Student</p>
+</header>
+
+<section class="intro">
+    <img src="https://img.freepik.com/free-vector/woman-with-long-brown-hair-pink-shirt_90220-2940.jpg" alt="Profile">
+    <p id="aboutText">
+        I am an Information Technology student with interest in software development.
+    </p>
+</section>
+
+<section class="grid">
+
+    <div class="card">
+        <h2>Education</h2>
+        <p>
+            <b>B.Tech in Information Technology</b><br>
+            VESIT, Chembur<br>
+            2024 – 2028
+        </p>
+    </div>
+
+    <div class="card">
+        <h2>Technical Skills</h2>
+        <ul>
+            <li>HTML, CSS, JavaScript</li>
+            <li>Java / C</li>
+            <li>MySQL</li>
+        </ul>
+    </div>
+
+    <div class="card">
+        <h2>Projects</h2>
+        <ul>
+            <li>Personal Portfolio Website</li>
+            <li>Instagram DBMS</li>
+        </ul>
+    </div>
+
+</section>
+
+<!-- DOM MANIPULATION PRACTICAL SECTION -->
+
+<section id="domSection">
+    <h2>DOM Manipulation Practical</h2>
+
+    <!-- 1. Change Paragraph Text -->
+    <h3>1. Change Paragraph Text</h3>
+    <p id="demoPara">This is original paragraph text.</p>
+    <button onclick="changeText()">Change Text</button>
+
+    <hr>
+
+    <!-- 2 & 3. Add and Remove List Items -->
+    <h3>2 & 3. Dynamic List</h3>
+    <ul id="dynamicList"></ul>
+    <button onclick="addItem()">Add Item</button>
+    <button onclick="removeItem()">Remove Last Item</button>
+
+    <hr>
+
+    <!
